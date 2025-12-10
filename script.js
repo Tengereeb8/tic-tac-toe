@@ -63,9 +63,15 @@ function checkWin(player) {
 
 function restart() {
   board = ["", "", "", "", "", "", "", "", ""];
+
   currentPlayer = "X";
   gameOver = false;
+
   statusText.textContent = "X's turn";
-  clickSound.play(x);
-  document.querySelectorAll(".cell").forEach((c) => (c.textContent = ""));
+
+  clickSound.play();
+
+  document.querySelectorAll(".cell").forEach((cell) => {
+    cell.textContent = "";
+  });
 }
